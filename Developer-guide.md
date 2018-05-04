@@ -6,5 +6,18 @@
 
 2. Get API:
 
-`FactionsAddonsAPI api = ((FactionsAddons) pluginManager.getPlugin("FactionsAddons")).getAPI();`
+`((FactionsAddons) pluginManager.getPlugin("FactionsAddons")).getAPI();`
+
+### Getting SpawnerManager
+1. Check if Spawner module is enabled:
+
+`api.isModuleEnabled(Module.SPAWNERS)`
+
+2. Get SpawnerManager:
+
+`api.getSpawnerManager();`
+
+### Getting PlayerSettingsManager:
+`api.getPlayerSettingsManager();`
+
 
